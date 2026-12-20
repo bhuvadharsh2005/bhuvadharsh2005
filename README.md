@@ -1,16 +1,168 @@
-## Hi there 👋
+# 👋 Hi, I'm Harsh Bhuvad!
 
-<!--
-**bhuvadharsh2005/bhuvadharsh2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<div align="center">
 
-Here are some ideas to get you started:
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:7C3AED&height=200&section=header&text=HARSH%20BHUVAD&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Enthusiast%20%7C%20Developer%20%7C%20Tech%20Explorer&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:164E63,100:7C3AED\&height=200\&section=header\&text=HARSH%20BHUVAD\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=AI%2FML%20Enthusiast%20%7C%20Developer%20%7C%20Tech%20Explorer\&descAlignY=58\&descSize=17)" width="100%" alt="Harsh Bhuvad banner"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Computer+Vision+Enthusiast;Turning+Ideas+Into+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=2500\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Computer+Vision+Enthusiast;Turning+Ideas+Into+Intelligent+Solutions)" alt="Typing SVG"/>
+\</a>
+
+\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=bhuvadharsh2005&label=Profile%20Views&color=0891b2&style=for-the-badge](https://komarev.com/ghpvc/?username=bhuvadharsh2005\&label=Profile%20Views\&color=0891b2\&style=for-the-badge)" alt="Profile Views"/>
+
+\</div>
+
+---
+
+## 🙋‍♂️ About Me
+
+\<img align="right" width="180" src="[https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif](https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif)" alt="Developer coding"/>
+
+- 🎓 IT student at **K.C. College of Engineering and Management Studies and Research**.
+- 🤖 Interested in **Artificial Intelligence and Machine Learning**.
+- 🧠 Exploring Deep Learning, Computer Vision and Data Analytics.
+- 💻 Programming with Python and C, with basic Java knowledge.
+- 🚀 Interested in building practical AI-powered applications.
+- 🔍 Always exploring new technologies and learning by building projects.
+- 🤝 Open to collaborating on interesting AI/ML and software development projects.
+
+\<br clear="right"/>
+
+---
+
+## ⚡ What I'm Currently Exploring
+
+- Machine Learning and Deep Learning
+- Computer Vision and Object Detection
+- YOLO and OpenCV
+- Python for AI/ML and Data Analytics
+- SQL and Data Visualization
+- Full-Stack Development for AI applications
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,c,java,js,html,css](https://skillicons.dev/icons?i=python,c,java,js,html,css)" alt="Programming Languages"/>
+\</p>
+
+### 🤖 AI / ML and Data Science
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn)" alt="AI ML Technologies"/>
+\</p>
+
+\<p>
+\<img src="[https://img.shields.io/badge/YOLO-Computer%20Vision-111F68?style=for-the-badge&logo=ultralytics&logoColor=white](https://img.shields.io/badge/YOLO-Computer%20Vision-111F68?style=for-the-badge\&logo=ultralytics\&logoColor=white)" alt="YOLO"/>
+\<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
+\<img src="[https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>
+\<img src="[https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge)" alt="Matplotlib"/>
+\</p>
+
+### 🌐 Web Development and Backend
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,fastapi,flask,nodejs,mongodb,mysql](https://skillicons.dev/icons?i=react,fastapi,flask,nodejs,mongodb,mysql)" alt="Web Development"/>
+\</p>
+
+### ⚙️ Tools and Platforms
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=vscode,git,github,anaconda,linux,docker](https://skillicons.dev/icons?i=vscode,git,github,anaconda,linux,docker)" alt="Development Tools"/>
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🛡️ IBVAP — Intelligent Border Video Analytics Platform
+
+An AI-powered video analytics platform for intelligent border surveillance.
+
+- YOLO-based object detection.
+- Multi-object tracking with ByteTrack.
+- Intrusion and suspicious activity detection.
+- Automatic Number Plate Recognition integration.
+- Threat analysis and alert management.
+
+**Technologies:** Python, FastAPI, YOLO, OpenCV, ByteTrack.
+
+\<!-- Add your project repository URL when ready -->
+
+### 🌡️ HeatShield-AI
+
+An AI-powered climate intelligence project focused on understanding urban heat patterns and climate risks.
+
+- Interactive climate visualization.
+- Geospatial data analysis.
+- Climate simulation and analytics.
+- AI-assisted climate insights.
+
+**Technologies:** Python, Streamlit, Google Earth Engine, Geospatial Analysis.
+
+\<!-- Add your project repository URL when ready -->
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvadharsh2005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvadharsh2005\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/>
+
+\<br/>\<br/>
+
+\<img width="60%" src="[https://github-readme-streak-stats.herokuapp.com/?user=bhuvadharsh2005&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=bhuvadharsh2005\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+
+\</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=bhuvadharsh2005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=bhuvadharsh2005\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8)" width="100%" alt="GitHub Trophies"/>
+
+\</div>
+
+---
+
+## 🐍 Contribution Graph
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/bhuvadharsh2005/ADITYAVOFFICIAL/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/bhuvadharsh2005/ADITYAVOFFICIAL/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake"/>
+
+\</div>
+
+---
+
+## 🤝 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/bhuvadharsh2005](https://github.com/bhuvadharsh2005)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a>
+
+\<!-- Add your LinkedIn and email links here -->
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💡 "Learning, Building, Experimenting, and Innovating."
+
+**Thanks for visiting my profile! Let's build something amazing together.**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:164E63,100:0F172A&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,50:164E63,100:0F172A\&height=110\&section=footer)" width="100%" alt="Footer banner"/>
+
+\</div>
