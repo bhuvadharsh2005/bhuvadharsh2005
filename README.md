@@ -1,10 +1,12 @@
 ﻿# 👋 Hi, I'm Harsh Bhuvad!
 
+
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/bhuvadharsh2005/bhuvadharsh2005/main/header.gif"
-    width="95%"
+    width="100%"
     alt="Wake up, Daddy's home"
+    style="display: block; width: 100%; max-width: 100%; height: auto;"
   />
 </div>
 
