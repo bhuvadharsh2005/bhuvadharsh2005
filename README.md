@@ -117,16 +117,15 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 
 ---
 
-## GitHub Trophies
+## GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=bhuvadharsh2005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Trophies"/>
+<img src="https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005&show_icons=true&theme=tokyonight&hide_border=true" width="80%" alt="GitHub Statistics"/>
 
 </div>
 
 ---
-
 ## Contribution Graph
 
 <div align="center">
