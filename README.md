@@ -143,16 +143,21 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 <a href="https://github.com/bhuvadharsh2005">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+&nbsp;
+<a href="https://www.linkedin.com/in/harsh-bhuvad-719350286/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:bhuvadharsh2005@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-\<!-- Add your LinkedIn profile and professional email here -->
+<br/><br/>
+
+**Let's connect, collaborate and build something amazing!**
 
 </div>
-
----
-
-<div align="center">
-
-### "Learning, Building, Experimenting, and Innovating."
+## "Learning, Building, Experimenting, and Innovating."
 
 **Thanks for visiting my profile! Let's build something amazing together.**
 
