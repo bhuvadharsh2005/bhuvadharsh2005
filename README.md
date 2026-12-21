@@ -131,7 +131,7 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 
 ---
 
-# 🐍 CONTRIBUTION SNAKE
+# 🐍 CONTRIBUTION 
 
 <div align="center">
 
