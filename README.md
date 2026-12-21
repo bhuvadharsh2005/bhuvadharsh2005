@@ -1,22 +1,22 @@
 # Hi, I'm Harsh Bhuvad!
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:7C3AED&height=200&section=header&text=HARSH%20BHUVAD&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Enthusiast%20%7C%20Developer%20%7C%20Tech%20Explorer&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:164E63,100:7C3AED\&height=200\&section=header\&text=HARSH%20BHUVAD\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=AI%2FML%20Enthusiast%20%7C%20Developer%20%7C%20Tech%20Explorer\&descAlignY=58\&descSize=17)" width="100%" alt="Harsh Bhuvad banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:7C3AED&height=200&section=header&text=HARSH%20BHUVAD&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Enthusiast%20%7C%20Developer%20%7C%20Tech%20Explorer&descAlignY=58&descSize=17" width="100%" alt="Harsh Bhuvad banner"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Computer+Vision+Enthusiast;Turning+Ideas+Into+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=2500\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Computer+Vision+Enthusiast;Turning+Ideas+Into+Intelligent+Solutions)" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Computer+Vision+Enthusiast;Turning+Ideas+Into+Intelligent+Solutions" alt="Typing SVG"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=bhuvadharsh2005&label=Profile%20Views&color=0891b2&style=for-the-badge](https://komarev.com/ghpvc/?username=bhuvadharsh2005\&label=Profile%20Views\&color=0891b2\&style=for-the-badge)" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=bhuvadharsh2005&label=Profile%20Views&color=0891b2&style=for-the-badge" alt="Profile Views"/>
 
-\</div>
+</div>
 
 ---
 
 ## About Me
 
-\<img align="right" width="180" src="[https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif](https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif)" alt="Developer coding"/>
+<img align="right" width="180" src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif" alt="Developer coding"/>
 
 - IT student at **K.C. College of Engineering and Management Studies and Research**.
 - Interested in **Artificial Intelligence and Machine Learning**.
@@ -26,7 +26,7 @@
 - Always exploring new technologies and learning by building projects.
 - Open to collaborating on interesting AI/ML and software development projects.
 
-\<br clear="right"/>
+<br clear="right"/>
 
 ---
 
@@ -45,32 +45,32 @@
 
 ### Programming Languages
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=python,c,java,js,html,css](https://skillicons.dev/icons?i=python,c,java,js,html,css)" alt="Programming Languages"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,c,java,js,html,css" alt="Programming Languages"/>
+</p>
 
 ### AI / ML and Data Science
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn)" alt="AI ML Technologies"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="AI ML Technologies"/>
+</p>
 
-\<p align="left">
-\<img src="[https://img.shields.io/badge/YOLO-Computer%20Vision-111F68?style=for-the-badge&logo=ultralytics&logoColor=white](https://img.shields.io/badge/YOLO-Computer%20Vision-111F68?style=for-the-badge\&logo=ultralytics\&logoColor=white)" alt="YOLO"/>
-\<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
-\<img src="[https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>
-\<img src="[https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge)" alt="Matplotlib"/>
-\</p>
+<p align="left">
+<img src="https://img.shields.io/badge/YOLO-Computer%20Vision-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="YOLO"/>
+<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge" alt="Matplotlib"/>
+</p>
 
 ### Web Development and Backend
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=react,fastapi,flask,nodejs,mongodb,mysql](https://skillicons.dev/icons?i=react,fastapi,flask,nodejs,mongodb,mysql)" alt="Web Development"/> \</p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=react,fastapi,flask,nodejs,mongodb,mysql" alt="Web Development"/> </p>
 
 ### Tools and Platforms
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=vscode,git,github,anaconda,linux,docker](https://skillicons.dev/icons?i=vscode,git,github,anaconda,linux,docker)" alt="Development Tools"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vscode,git,github,anaconda,linux,docker" alt="Development Tools"/>
+</p>
 
 ---
 
@@ -103,62 +103,62 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 
 ## GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvadharsh2005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvadharsh2005\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvadharsh2005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="60%" src="[https://github-readme-streak-stats.herokuapp.com/?user=bhuvadharsh2005&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=bhuvadharsh2005\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+<img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=bhuvadharsh2005&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-\</div>
+</div>
 
 ---
 
 ## GitHub Trophies
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=bhuvadharsh2005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=bhuvadharsh2005\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8)" width="100%" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=bhuvadharsh2005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Trophies"/>
 
-\</div>
+</div>
 
 ---
 
 ## Contribution Graph
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/bhuvadharsh2005/bhuvadharsh2005/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/bhuvadharsh2005/bhuvadharsh2005/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/bhuvadharsh2005/bhuvadharsh2005/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
-\</div>
+</div>
 
 ---
 
 ## Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/bhuvadharsh2005](https://github.com/bhuvadharsh2005)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
+<a href="https://github.com/bhuvadharsh2005">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 \<!-- Add your LinkedIn profile and professional email here -->
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### "Learning, Building, Experimenting, and Innovating."
 
 **Thanks for visiting my profile! Let's build something amazing together.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:164E63,100:0F172A&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,50:164E63,100:0F172A\&height=110\&section=footer)" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:164E63,100:0F172A&height=110&section=footer" width="100%" alt="Footer banner"/>
 
-\</div>
+</div>
 
 
