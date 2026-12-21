@@ -1,8 +1,13 @@
 ﻿# 👋 Hi, I'm Harsh Bhuvad!
 
 <div align="center">
+  <img
+    src="https://raw.githubusercontent.com/bhuvadharsh2005/bhuvadharsh2005/main/header.gif"
+    width="95%"
+    alt="Wake up, Daddy's home"
+  />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:7C3AED&height=220&section=header&text=HARSH%20BHUVAD&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20ENTHUSIAST%20%7C%20DEVELOPER%20%7C%20TECH%20EXPLORER&descAlignY=60&descSize=17" width="100%" alt="Harsh Bhuvad Banner"/>
 
 ### 🚀 Exploring Technology | Building Intelligent Solutions
 
