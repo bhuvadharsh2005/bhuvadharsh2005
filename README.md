@@ -18,7 +18,9 @@
 
 # 🙋‍♂️ ABOUT ME
 
+\<div align="center">
 \<img align="right" width="190" src="[https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif](https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif)" alt="Animated developer"/>
+\</div>
 
 I'm **Harsh Bhuvad**, an IT student passionate about technology, programming and Artificial Intelligence.
 
@@ -36,14 +38,14 @@ I'm **Harsh Bhuvad**, an IT student passionate about technology, programming and
 
 # ⚡ WHAT I'M CURRENTLY EXPLORING
 
-| 🔬 Area                 | 🎯 Learning Focus                     |
-| ----------------------- | ------------------------------------- |
-| Artificial Intelligence | Machine Learning and Deep Learning    |
-| Computer Vision         | Object Detection and Image Processing |
-| AI Frameworks           | YOLO and OpenCV                       |
-| Data Science            | Python, Pandas and NumPy              |
-| Databases               | SQL and Data Management               |
-| Development             | Full-Stack AI Applications            |
+| 🔬 Area                    | 🎯 Learning Focus                     |
+| :------------------------- | :------------------------------------ |
+| 🤖 Artificial Intelligence | Machine Learning and Deep Learning    |
+| 👁️ Computer Vision        | Object Detection and Image Processing |
+| 🎯 AI Frameworks           | YOLO and OpenCV                       |
+| 📊 Data Science            | Python, Pandas and NumPy              |
+| 🗄️ Databases              | SQL and Data Management               |
+| 🌐 Development             | Full-Stack AI Applications            |
 
 ---
 
@@ -88,7 +90,7 @@ I'm **Harsh Bhuvad**, an IT student passionate about technology, programming and
 
 An AI-powered video analytics platform designed for intelligent border surveillance.
 
-**Key Features:**
+**✨ Key Features**
 
 - 🎯 YOLO-based object detection.
 - 👁️ Multi-object tracking using ByteTrack.
@@ -96,20 +98,20 @@ An AI-powered video analytics platform designed for intelligent border surveilla
 - 🔍 Automatic Number Plate Recognition integration.
 - 📊 Threat analysis and alert management.
 
-**Technologies:** Python | FastAPI | YOLO | OpenCV | ByteTrack
+**🧰 Technologies:** Python | FastAPI | YOLO | OpenCV | ByteTrack
 
 ## 🌡️ HeatShield-AI
 
 An AI-powered climate intelligence project focused on understanding urban heat patterns and climate risks.
 
-**Key Features:**
+**✨ Key Features**
 
 - 🌍 Interactive climate visualization.
 - 📍 Geospatial data analysis.
 - 📈 Climate simulation and analytics.
 - 🧠 AI-assisted climate insights.
 
-**Technologies:** Python | Streamlit | Google Earth Engine | Geospatial Analysis
+**🧰 Technologies:** Python | Streamlit | Google Earth Engine | Geospatial Analysis
 
 ---
 
@@ -133,7 +135,7 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 
 \<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/bhuvadharsh2005/ADITYAVOFFICIAL/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/bhuvadharsh2005/ADITYAVOFFICIAL/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub Contribution Snake"/>
+\<img src="[https://raw.githubusercontent.com/bhuvadharsh2005/bhuvadharsh2005/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/bhuvadharsh2005/bhuvadharsh2005/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub Contribution Snake"/>
 
 \</div>
 
@@ -143,15 +145,17 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 
 \<div align="center">
 
-### Let's connect and build something amazing!
+### 💬 Let's connect and build something amazing!
 
-\<a href="[https://github.com/bhuvadharsh2005](https://github.com/bhuvadharsh2005)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
+\<a href="[https://github.com/bhuvadharsh2005](https://github.com/bhuvadharsh2005)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a>
 
 \<a href="[https://www.linkedin.com/in/harsh-bhuvad-719350286](https://www.linkedin.com/in/harsh-bhuvad-719350286)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
 
 \<a href="mailto\:bhuvadharsh2005\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+
+\<br/>\<br/>
+
+📩 **Email:** [bhuvadharsh2005@gmail.com](mailto\:bhuvadharsh2005@gmail.com)
 
 \</div>
 
