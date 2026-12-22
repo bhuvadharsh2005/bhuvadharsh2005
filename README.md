@@ -88,7 +88,7 @@ I'm **Harsh Bhuvad**, an IT student passionate about technology, programming and
 
 ---
 
-# 🚀 FEATURED PROJECTS
+# <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="35" /> FEATURED PROJECTS
 
 ## 🛡️ IBVAP — Intelligent Border Video Analytics Platform
 
@@ -117,9 +117,9 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 
 **🧰 Technologies:** Python | Streamlit | Google Earth Engine | Geospatial Analysis
 
----
 
-<h1 align="center"><img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="35" />&nbsp;GITHUB STATISTICS</h1>
+---
+<h1 align="left"><img src="./graph.svg" width="26" alt="" />&nbsp;GITHUB STATISTICS</h1>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
