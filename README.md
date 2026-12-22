@@ -1,64 +1,57 @@
-﻿# 👋 Hi, I'm Harsh Bhuvad!
+﻿<img alt="Coding" width="100%" src="http://www.cs.jyu.fi/ai/vagan/DL4CC_files/image002.gif">
 
 
 
 
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/bhuvadharsh2005/bhuvadharsh2005/main/header.gif"
-    width="78%"
-    alt="Wake up, Daddy's home"
-  />
-</div>
+<h1 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="45" />&nbsp;Hi, I'm Harsh Bhuvad!</h1>
+
+
+<br>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Computer+Vision+Enthusiast;Building+Real-World+AI+Projects;Learning+%7C+Building+%7C+Innovating" alt="Typing animation"/>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=bhuvadharsh2005&label=PROFILE+VISITORS&color=0891b2&style=for-the-badge" alt="Profile Visitors"/>
+</p>
 
 
 
 
 
-### 🚀 Exploring Technology | Building Intelligent Solutions
+# <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Raising%20Hand.png" width="35" /> ABOUT ME
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Computer+Vision+Enthusiast;Building+Real-World+AI+Projects;Learning+%7C+Building+%7C+Innovating" alt="Typing animation"/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=bhuvadharsh2005&label=PROFILE+VISITORS&color=0891b2&style=for-the-badge" alt="Profile Visitors"/>
-
-</div>
-
----
-
-# 🙋‍♂️ ABOUT ME
-
-<div align="center">
-<img align="right" width="190" src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif" alt="Animated developer"/>
-</div>
+<img align="right" width="290" vspace="50" src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif" alt="Animated developer"/>
 
 I'm **Harsh Bhuvad**, an IT student passionate about technology, programming and Artificial Intelligence.
 
-- 🎓 IT student at **K.C. College of Engineering and Management Studies and Research**.
-- 🤖 Passionate about **Artificial Intelligence and Machine Learning**.
-- 🧠 Exploring Deep Learning, Computer Vision and Data Analytics.
-- 💻 Programming with Python and C, with basic Java knowledge.
-- 🚀 Interested in developing practical AI-powered applications.
-- 🔍 Always learning new technologies through hands-on projects.
-- 🤝 Open to collaborating on interesting AI/ML and software development projects.
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Student.png" width="25" />&nbsp;&nbsp;IT student at <b>K.C. College of Engineering and Management Studies and Research</b>.<br>
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="25" />&nbsp;&nbsp;Passionate about <b>Artificial Intelligence and Machine Learning</b>.<br>
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" width="25" />&nbsp;&nbsp;Exploring Deep Learning, Computer Vision and Data Analytics.<br>
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="25" />&nbsp;&nbsp;Programming with Python and C, with basic Java knowledge.<br>
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="25" />&nbsp;&nbsp;Interested in developing practical AI-powered applications.<br>
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Detective.png" width="25" />&nbsp;&nbsp;Always learning new technologies through hands-on projects.<br>
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="25" />&nbsp;&nbsp;Open to collaborating on interesting AI/ML and software development projects.
+
+<img align="absmiddle" src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="25" />&nbsp;&nbsp;Feel free to reach out at my social links above
 
 <br clear="right"/>
 
----
 
-# ⚡ WHAT I'M CURRENTLY EXPLORING
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="35" /> WHAT I'M CURRENTLY EXPLORING
 
-| 🔬 Area                    | 🎯 Learning Focus                     |
-| :------------------------- | :------------------------------------ |
-| 🤖 Artificial Intelligence | Machine Learning and Deep Learning    |
-| 👁️ Computer Vision        | Object Detection and Image Processing |
-| 🎯 AI Frameworks           | YOLO and OpenCV                       |
-| 📊 Data Science            | Python, Pandas and NumPy              |
-| 🗄️ Databases              | SQL and Data Management               |
-| 🌐 Development             | Full-Stack AI Applications            |
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="25" />&nbsp;&nbsp;<b>AI:</b> Machine Learning and Deep Learning<br>
 
----
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Eye.png" width="25" />&nbsp;&nbsp;<b>Computer Vision:</b> Object Detection and Image Processing<br>
+
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="25" />&nbsp;&nbsp;<b>AI Frameworks:</b> YOLO and OpenCV<br>
+
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Crystal%20Ball.png" width="25" />&nbsp;&nbsp;<b>Data Science:</b> Python, Pandas and NumPy<br>
+
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="25" />&nbsp;&nbsp;<b>Databases:</b> SQL and Data Management
 
 # 🛠️ MY TECH STACK
 
@@ -126,23 +119,20 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 
 ---
 
-# 📊 GITHUB STATISTICS
+<h1 align="center"><img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="35" />&nbsp;GITHUB STATISTICS</h1>
 
-<div align="center">
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvadharsh2005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvadharsh2005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=bhuvadharsh2005&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com/?user=bhuvadharsh2005&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
-# 🐍 CONTRIBUTION 
+# <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="35" /> CONTRIBUTION
 
 <div align="center">
 
@@ -152,23 +142,19 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 
 ---
 
-# 🤝 CONNECT WITH ME
+<h1 align="center"><img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="35" />&nbsp;CONNECT WITH ME</h1>
 
-<div align="center">
+<h3 align="center">Let's connect and build something amazing!&nbsp;<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" /></h3>
 
-### 💬 Let's connect and build something amazing!
+<p align="center">
+  <a href="https://github.com/bhuvadharsh2005"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/harsh-bhuvad-719350286"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:bhuvadharsh2005@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
 
-<a href="https://github.com/bhuvadharsh2005"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> </a>
-
-<a href="https://www.linkedin.com/in/harsh-bhuvad-719350286"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a>
-
-<a href="mailto\:bhuvadharsh2005\@gmail.com"> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/> </a>
-
-<br/><br/>
-
-📩 **Email:** [bhuvadharsh2005@gmail.com](mailto\:bhuvadharsh2005@gmail.com)
-
-</div>
+<p align="center"><b>Email:</b> <a href="mailto:bhuvadharsh2005@gmail.com">bhuvadharsh2005@gmail.com</a></p>
 
 ---
 
