@@ -33,13 +33,13 @@ I'm **Harsh Bhuvad**, an IT student passionate about technology, programming and
 <img align="right" width="320" vspace="30" src="./header.gif" alt="Wake up, Daddy's home" />
 
 
-<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Student.png" width="25" />&nbsp;&nbsp;IT student at <b>K.C. College of Engineering and Management Studies and Research</b>.<br>
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Student.png" width="25" />&nbsp;&nbsp;IT student at <b>K.C. College of Engineering , Management Studies and Research</b>.<br>
 <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="25" />&nbsp;&nbsp;Passionate about <b>Artificial Intelligence and Machine Learning</b>.<br>
 <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" width="25" />&nbsp;&nbsp;Exploring Deep Learning, Computer Vision and Data Analytics.<br>
 <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="25" />&nbsp;&nbsp;Programming with Python and C, with basic Java knowledge.<br>
 <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="25" />&nbsp;&nbsp;Interested in developing practical AI-powered applications.<br>
 <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Detective.png" width="25" />&nbsp;&nbsp;Always learning new technologies through hands-on projects.<br>
-<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="25" />&nbsp;&nbsp;Open to collaborating on interesting AI/ML and software development projects.
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="25" />&nbsp;&nbsp;Open to collaborating on interesting AI/ML and software  projects.
 
 <img align="absmiddle" src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="25" />&nbsp;&nbsp;Feel free to reach out at my social links above
 
