@@ -1,5 +1,9 @@
 ﻿<img alt="Coding" width="100%" src="http://www.cs.jyu.fi/ai/vagan/DL4CC_files/image002.gif">
 
+<p align="center">
+  <img src="./end-clear.gif" width="50%" alt="This profile page is best viewed in dark mode" />
+</p>
+
 
 
 
