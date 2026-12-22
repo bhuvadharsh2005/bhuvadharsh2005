@@ -19,14 +19,15 @@
 </p>
 
 
-
-
-
 # <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Raising%20Hand.png" width="35" /> ABOUT ME
 
-<img align="right" width="290" vspace="50" src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif" alt="Animated developer"/>
+
+
 
 I'm **Harsh Bhuvad**, an IT student passionate about technology, programming and Artificial Intelligence.
+
+<img align="right" width="320" vspace="30" src="./header.gif" alt="Wake up, Daddy's home" />
+
 
 <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Student.png" width="25" />&nbsp;&nbsp;IT student at <b>K.C. College of Engineering and Management Studies and Research</b>.<br>
 <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="25" />&nbsp;&nbsp;Passionate about <b>Artificial Intelligence and Machine Learning</b>.<br>
@@ -41,10 +42,10 @@ I'm **Harsh Bhuvad**, an IT student passionate about technology, programming and
 <br clear="right"/>
 
 
+
 # <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="35" /> WHAT I'M CURRENTLY EXPLORING
 
-<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="25" />&nbsp;&nbsp;<b>AI:</b> Machine Learning and Deep Learning<br>
-
+<img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="25" />&nbsp;&nbsp;<b>AI:</b> Machine Learning and Deep Learning<br><img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" alt="Penguin" width="15%" /><br>
 <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Eye.png" width="25" />&nbsp;&nbsp;<b>Computer Vision:</b> Object Detection and Image Processing<br>
 
 <img align="absmiddle" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="25" />&nbsp;&nbsp;<b>AI Frameworks:</b> YOLO and OpenCV<br>
