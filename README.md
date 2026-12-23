@@ -127,7 +127,7 @@ An AI-powered climate intelligence project focused on understanding urban heat p
 <h1 align="left"><img src="./graph.svg" width="26" alt="" />&nbsp;GITHUB STATISTICS</h1>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhuvadharsh2005&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvadharsh2005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
